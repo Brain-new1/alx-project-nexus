@@ -1,0 +1,1 @@
+mutation {createItem(name:"Test",price:20){name}}
