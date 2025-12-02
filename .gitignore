@@ -1,2 +1,90 @@
+# =====================================
+# Python
+# =====================================
 __pycache__/
+*.py[cod]
+*$py.class
+
+# Byte-compiled / optimized files
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# =====================================
+# Django
+# =====================================
+# SQLite database (if used instead of PostgreSQL)
+db.sqlite3
+
+# Django secret key file (if stored separately)
+secret_key.txt
+
+# Media and static collected files
+/media/
+staticfiles/
+static_root/
+
+# Celery + Redis cache files
+celerybeat-schedule
+*.pid
+
+# Logs
+*.log
+*.pot
+*.pyc
+*.mo
+
+# =====================================
+# OS/System Files
+# =====================================
+.DS_Store
+Thumbs.db
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# =====================================
+# IDE / Editor Ignore
+# =====================================
+.vscode/
+.idea/
+.spyproject
+*.sublime-project
+*.sublime-workspace
+
+# PyCharm
+# JetBrains cache
+.idea/
+*.iml
+
+# =====================================
+# Git + Build Ignore
+# =====================================
+*.bak
+*.swp
+*.tmp
+
+# Compiled
+dist/
+build/
+*.egg-info/
+
+# =====================================
+# Node (if frontend used later)
+# =====================================
+node_modules/
+npm-debug.log*
+
+# =====================================
+# ENV Files (important security)
+# =====================================
+.env
 *.env
+
+# You can add database credentials or secrets here:
+# Do NOT commit real secrets!

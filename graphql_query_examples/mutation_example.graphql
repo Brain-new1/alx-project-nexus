@@ -1,0 +1,28 @@
+# Create new product
+mutation {
+  createProduct(name: "Laptop", price: 850.00, categoryId: 1) {
+    product {
+      id
+      name
+      price
+    }
+  }
+}
+
+# Update product price
+mutation {
+  updatePrice(id: 3, price: 1000.00) {
+    product {
+      id
+      name
+      price
+    }
+  }
+}
+
+# Delete product
+mutation {
+  deleteProduct(id: 5) {
+    message
+  }
+}

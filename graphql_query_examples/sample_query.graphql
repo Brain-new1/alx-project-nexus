@@ -1,0 +1,24 @@
+# Fetch all products
+query {
+  products {
+    id
+    name
+    price
+    category {
+      id
+      name
+    }
+  }
+}
+
+# Fetch a single product by ID
+query {
+  product(id: 1) {
+    id
+    name
+    price
+    category {
+      name
+    }
+  }
+}
